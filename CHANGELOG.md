@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Fixed
+
+- Manifest: the `stop_id` and `line` settings use the `string` type, as the store requires (`text` was rejected).
+
 ### Added
 
 - First version of the Filibus Chartres integration, created from the Gladys JavaScript template.
