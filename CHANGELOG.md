@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-14
+
 ### Fixed
 
 - Manifest: the `stop_id` and `line` settings use the `string` type, as the store requires (`text` was rejected).
@@ -29,4 +31,5 @@ the notes of the version's GitHub Release.
 
 - SDK `@gladysassistant/integration-sdk` checked: 0.16.1 is already the latest version.
 
-[Unreleased]: https://github.com/gboulvin/gladys-filibus-chartres/commits/main
+[Unreleased]: https://github.com/gboulvin/gladys-filibus-chartres/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/gboulvin/gladys-filibus-chartres/releases/tag/v1.1.0
