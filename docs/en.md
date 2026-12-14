@@ -1,6 +1,6 @@
 # Filibus Chartres
 
-Réseau de Chartres
+Next buses, delays and vehicles of the Filibus network (Chartres, France), read from the open real-time feed of the network. No account and no API key: the service is reached through the cloud.
 
 ## Installation
 
@@ -10,11 +10,22 @@ Réseau de Chartres
 
 ## Configuration
 
-Open the **Configuration** tab of the integration and fill in the requested fields. Each field is explained on the screen. Save: the integration connects and shows its status.
+- **Watched stop**: the GTFS `stop_id` of your stop (see `stops.txt` in the [Filibus open data](https://transport.data.gouv.fr/datasets/reseau-filibus)), e.g. `0:FRICH2A`. Optional.
+- **Line filter**: only count the vehicles of one line (`A`, `2`...). Optional.
+- **Approach threshold** and **Delay threshold**: minutes used by the scene triggers.
+- **Refresh interval**: how often the feed is read (one minute minimum).
+
+The **Test the Filibus feed** button checks that the feed answers.
 
 ## Usage
 
-The devices found by the integration show up in Gladys. You can add them to your dashboards and use them in your scenes.
+The integration creates one device, **Filibus Chartres**, with three sensors: vehicles in service, average delay (minutes) and minutes before the next bus at the watched stop. Add them to your dashboards.
+
+## Scenes and dashboards
+
+- Triggers: **Bus approaching** (next bus within the approach threshold, variables `stop` and `minutes`) and **Network delayed** (average delay reaches the threshold, variable `delay`). Each one fires once when the condition starts.
+- Action: **Refresh the Filibus data** reads the feed now and returns `vehicles`, `average_delay` and `next_arrival` (-1 when no bus is heading to the stop).
+- Widget: **Filibus network** shows the three values, the watched stop and line, and a refresh button.
 
 ## Help
 
