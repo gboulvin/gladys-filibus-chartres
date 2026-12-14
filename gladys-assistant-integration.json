@@ -44,7 +44,7 @@
     },
     {
       "key": "stop_id",
-      "type": "text",
+      "type": "string",
       "label": {
         "en": "Watched stop",
         "fr": "Arrêt suivi",
@@ -68,7 +68,7 @@
     },
     {
       "key": "line",
-      "type": "text",
+      "type": "string",
       "label": {
         "en": "Line filter",
         "fr": "Filtre de ligne",
