@@ -13,5 +13,16 @@ the notes of the version's GitHub Release.
 ### Added
 
 - First version of the Filibus Chartres integration, created from the Gladys JavaScript template.
+- Filibus network device (Chartres) fed by the open real-time feed: vehicles in service, average delay and next bus at a watched stop.
+- Scene triggers `bus_approaching` and `network_delayed`, scene action `refresh_network`, dashboard widget `network_status`.
+- Manifest action to test the feed, descriptions and texts in English, French, German and Spanish, cover image, documentation in four languages.
+
+### Removed
+
+- The template demo devices and the Open-Meteo example.
+
+### Changed
+
+- SDK `@gladysassistant/integration-sdk` checked: 0.16.1 is already the latest version.
 
 [Unreleased]: https://github.com/gboulvin/gladys-filibus-chartres/commits/main
